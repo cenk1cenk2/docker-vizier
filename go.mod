@@ -3,10 +3,10 @@ module gitlab.kilic.dev/docker/vizier
 go 1.27.0
 
 require (
-	github.com/cenk1cenk2/plumber/v7 v7.2.25
+	github.com/cenk1cenk2/plumber/v7 v7.2.26
 	github.com/invopop/jsonschema v0.14.0
 	github.com/mattn/go-shellwords v1.0.17
-	github.com/urfave/cli/v3 v3.16.0
+	github.com/urfave/cli/v3 v3.16.1
 	gopkg.in/yaml.v3 v3.0.1
 )
 
