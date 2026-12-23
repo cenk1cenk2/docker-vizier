@@ -110,7 +110,7 @@ update-docker-hub-readme:
   stage: post
   extends: .update-docker-hub-readme
   variables:
-    README_DESCRIPTION: |
+    README_SHORT_DESCRIPTION: |
       A very basic and dirty supervisor for multiple tasks running inside a Docker container.
   needs:
     - job: container
